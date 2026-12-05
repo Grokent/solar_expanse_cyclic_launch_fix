@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="SolarExpanse.CyclicLaunchFix.png" alt="Cyclic Launch Fix — retro-futurist poster" width="512">
+</p>
+
 # Cyclic Launch Fix
 
 A BepInEx 5 / Harmony mod for **Solar Expanse** that fixes the cyclical-mission
