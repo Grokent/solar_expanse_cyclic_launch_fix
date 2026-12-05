@@ -1,0 +1,12 @@
+The problem
+Cyclical missions that carry more than one resource only fit the first cargo row to your launch vehicle. The other resources are ignored, so the game thinks the rocket is overloaded and disables Next - even though the exact same load works when you select a single resource.
+
+What this fixes
+Checks the total cargo and spreads the launch vehicle's capacity across every resource, while counting modules, crew and fixed cargo at their real weight. A Falcon can now lift a mixed load, and a plan that is genuinely too heavy still fails.
+
+Requires BepInEx 5 (Windows x64).
+
+Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
+WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+Version 1.0.0
